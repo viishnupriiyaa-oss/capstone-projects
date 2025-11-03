@@ -49,9 +49,9 @@ On Clicking Upload to Database Button the data gets stored in the MySQL Database
 Further with the help of MODIFY menu the uploaded data’s in SQL Database can be accessed for Read, Update and Delete Operations.
 
 
-NAME : ARUNKUMAR BAIRAVAN
+NAME : Vishnupriya K
 
-BATCH: DW60DW61
+BATCH: DW67DW68
 
 DOMAIN : DATA SCIENCE
 
