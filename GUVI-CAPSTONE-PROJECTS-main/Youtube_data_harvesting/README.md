@@ -2,9 +2,9 @@ YouTube-Data-Harvesting-and-Warehousing-using-SQL-MongoDB-and-Streamlit.
 
 Problem Statement: The problem statement is to create a Streamlit application that allows users to access and analyze data from multiple YouTube channels.
 
-NAME : ARUNKUMAR BAIRAVAN
+NAME : Visnhupriya k
 
-BATCH: DW60DW61
+BATCH:  DW67DW68
 
 DOMAIN : DATA SCIENCE
 
